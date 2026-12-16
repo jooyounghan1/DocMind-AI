@@ -1,4 +1,5 @@
 from preprocessing import clean_text
+from chunking import split_text
 import pymupdf
 
 
@@ -40,3 +41,30 @@ with open("data/cleaned.txt", "w", encoding="utf-8") as file:
 print("전처리 결과 저장 완료!")
 
 print("PDF 분석 및 전처리 완료!")
+
+
+chunks = split_text(cleaned_text, chunk_size=300, overlap=30)   
+
+print(f"생성된 Chunk 개수: {len(chunks)}")
+
+for i, chunk in enumerate(chunks, start=1):
+    print(f"\n[Chunk {i}]")
+    print(chunk)
+    print(f"글자 수: {len(chunk)}")
+
+if chunks:
+    print(f"첫 번째 Chunk: {chunks[0]}")
+    print(f"마지막 Chunk: {chunks[-1]}")
+
+
+total_length = 0
+
+for chunk in chunks: 
+    total_length += len(chunk)
+
+if len(chunks) > 0: 
+    average_length = total_length / len(chunk)
+else: 
+    average_length = 0
+
+print(f"평균 Chunk 글자 수: {average_length:.2f}")
