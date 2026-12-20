@@ -6,7 +6,8 @@ import json
 from preprocessing import clean_text
 from chunking import split_text
 from metadata import create_metadata
-
+from pdf_parser import extract_pdf_text
+from document_utils import generate_document_id
 
 # ========================================
 # 1. 페이지 기본 설정
@@ -117,11 +118,18 @@ uploaded_file = st.file_uploader(
 
 if uploaded_file is not None:
 
+    document_id = generate_document_id(
+        uploaded_file.getvalue()
+    )
+
     result = st.session_state["analysis_result"]
 
     if result is not None:
 
-        if result["source"] != uploaded_file.name:
+        if (
+            result.get("document_id") != document_id
+            or result["source"] != uploaded_file.name
+        ):
 
             st.session_state["analysis_result"] = None
 
@@ -138,18 +146,10 @@ if uploaded_file is not None:
             text = ""
 
             try:
-                with pymupdf.open(
-                    stream=uploaded_file.getvalue(),
-                    filetype="pdf"
-                ) as document:
 
-                    page_count = len(document)
-
-                    for i, page in enumerate(
-                        document, start=1
-                    ):
-                        text += f"[{i}페이지]\n"
-                        text += page.get_text("text", sort=False) + "\n"
+                text, page_count = extract_pdf_text(
+                    uploaded_file.getvalue()
+                )
 
             except Exception:
                 st.error("PDF 파일을 읽을 수 없습니다.")
@@ -199,6 +199,7 @@ if uploaded_file is not None:
 
             st.session_state["analysis_result"] = {
                 "source": uploaded_file.name,
+                "document_id": document_id,
                 "page_count": page_count,
                 "text": text,
                 "cleaned_text": cleaned_text,

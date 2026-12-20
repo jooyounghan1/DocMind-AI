@@ -50,3 +50,13 @@
 - Added warnings for changed analysis settings.
 - Implemented document-change detection.
 - Tested analysis result persistence.
+
+### Day 7 - PDF Parser Refactoring and Document Identification
+
+- Refactored PDF extraction into a dedicated module.
+- Improved separation of UI and document processing logic.
+- Implemented SHA-256-based document identification.
+- Improved document-change detection.
+- Added document ID visualization.
+- Added automated document identification tests.
+- Improved project maintainability and modularity.
