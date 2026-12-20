@@ -1,8 +1,52 @@
 ## Development Log
 
+### Day 1 - PDF Text Extraction
+- Set up the Python development environment.
+- Initialized the Git and GitHub repository.
+- Implemented PDF text extraction using PyMuPDF.
+- Added page numbering and character counting.
+- Created a basic Streamlit interface for PDF uploads.
+
+### Day 2 - Text Preprocessing
+- Implemented a reusable text preprocessing module.
+- Removed unnecessary whitespace and line breaks.
+- Compared character counts before and after preprocessing.
+- Calculated the text reduction rate.
+- Added functionality to save cleaned text.
+- Added automated preprocessing tests.
+
 ### Day 3 - Text Chunking
 - Implemented fixed-size text chunking.
 - Added overlapping text segments.
 - Compared different chunk sizes.
-- Validated invalid chunking parameters.
-- Added automated tests.
+- Calculated the average chunk length.
+- Added validation for invalid chunking parameters.
+- Added automated chunking tests.
+
+### Day 4 - Streamlit Integration
+- Integrated PDF extraction, preprocessing, and chunking.
+- Added configurable chunk size and overlap sliders.
+- Implemented document statistics using Streamlit metrics.
+- Added expandable chunk previews.
+- Added a warning for missing PDF uploads.
+
+### Day 5 - Chunk Metadata and JSON Serialization
+
+- Implemented structured chunk metadata generation.
+- Added chunk IDs, document sources, and text lengths.
+- Stored chunk size and overlap parameters.
+- Implemented JSON serialization and export functionality.
+- Integrated metadata into the Streamlit dashboard.
+- Added metadata count and maximum chunk length metrics.
+- Implemented replacement character detection for PDF extraction.
+- Improved chunk text visualization.
+
+### Day 6 - Session State Management
+
+- Implemented Streamlit session state management.
+- Preserved document analysis results across reruns.
+- Stored document metadata and chunking settings.
+- Added analysis reset functionality.
+- Added warnings for changed analysis settings.
+- Implemented document-change detection.
+- Tested analysis result persistence.
