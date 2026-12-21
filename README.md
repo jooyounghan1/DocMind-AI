@@ -60,3 +60,14 @@
 - Added document ID visualization.
 - Added automated document identification tests.
 - Improved project maintainability and modularity.
+
+### Day 8 - Text Embeddings and Semantic Similarity
+
+- Integrated a multilingual Sentence Transformer model.
+- Implemented a reusable embedding engine.
+- Generated 384-dimensional text embeddings.
+- Implemented vector normalization.
+- Developed cosine similarity calculations.
+- Implemented basic semantic search.
+- Added automated similarity tests.
+- Updated project dependencies.
