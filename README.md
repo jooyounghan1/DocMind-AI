@@ -71,3 +71,13 @@
 - Implemented basic semantic search.
 - Added automated similarity tests.
 - Updated project dependencies.
+
+### Day 9 - Semantic Document Retrieval
+
+- Implemented a semantic document retrieval engine.
+- Added cosine similarity-based ranking.
+- Implemented configurable Top-K retrieval.
+- Added best-match document extraction.
+- Implemented minimum similarity filtering.
+- Integrated semantic search with PDF documents.
+- Added automated retrieval tests.
