@@ -81,3 +81,16 @@
 - Implemented minimum similarity filtering.
 - Integrated semantic search with PDF documents.
 - Added automated retrieval tests.
+
+### Day 10 - FAISS Vector Search Engine
+
+- Integrated FAISS for vector similarity search.
+- Implemented the FaissRetriever class.
+- Implemented vector indexing using IndexFlatIP.
+- Applied L2 normalization for cosine similarity.
+- Added vector count and dimension inspection.
+- Implemented configurable Top-K retrieval.
+- Added minimum similarity filtering.
+- Implemented invalid input and empty index handling.
+- Added automated FAISS retrieval tests.
+- Updated project dependencies.
