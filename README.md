@@ -106,3 +106,18 @@
 - Added persistence consistency tests.
 - Verified retrieval results before and after loading.
 - Excluded local vector storage from Git.
+
+### Day 12 - Document Management and Search UI
+
+- Implemented SHA-256 document identification.
+- Added document-specific storage paths.
+- Implemented saved index existence checks.
+- Built a Streamlit semantic search prototype.
+- Integrated FAISS retrieval with Streamlit.
+- Added configurable Top-K retrieval.
+- Added minimum similarity filtering.
+- Implemented resource caching.
+- Added search result count display.
+- Implemented empty query and missing file handling.
+- Added automated document management tests.
+- Verified existing retrieval and persistence functions.
