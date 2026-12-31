@@ -4,3 +4,8 @@ __pycache__/
 .env
 *.pyc
 data/
+# Local vector storage
+vector_store/
+my_vectors/
+*.faiss
+documents.json

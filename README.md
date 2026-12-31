@@ -94,3 +94,15 @@
 - Implemented invalid input and empty index handling.
 - Added automated FAISS retrieval tests.
 - Updated project dependencies.
+
+### Day 11 - FAISS Index Persistence
+
+- Implemented FAISS index serialization.
+- Implemented index loading and reuse.
+- Added JSON-based document storage.
+- Implemented custom storage directory selection.
+- Added document and vector count validation.
+- Implemented missing file exception handling.
+- Added persistence consistency tests.
+- Verified retrieval results before and after loading.
+- Excluded local vector storage from Git.
