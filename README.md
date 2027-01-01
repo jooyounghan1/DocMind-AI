@@ -121,3 +121,26 @@
 - Implemented empty query and missing file handling.
 - Added automated document management tests.
 - Verified existing retrieval and persistence functions.
+
+### Day 13 - PDF Search System Integration
+
+- Integrated PDF parsing and FAISS retrieval.
+- Implemented automatic document processing.
+- Added SHA-256-based document identification.
+- Implemented persistent document-level caching.
+- Added document metadata persistence.
+- Implemented cache hit and cache miss handling.
+- Built a Streamlit PDF search application.
+- Added document and vector statistics.
+- Added average chunk length calculation.
+- Implemented empty PDF validation.
+- Added PDF processing integration tests.
+- Verified existing functionality through regression tests.
+
+#### Current Limitations
+
+- Single-document retrieval only.
+- OCR is not supported yet.
+- Cache invalidation for model and chunk settings
+  is not implemented yet.
+- LLM-based answer generation is not implemented yet.

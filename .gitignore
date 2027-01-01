@@ -9,3 +9,8 @@ vector_store/
 my_vectors/
 *.faiss
 documents.json
+data/
+vector_store/
+my_vectors/
+*.faiss
+documents.json
